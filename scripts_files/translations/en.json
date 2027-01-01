@@ -1,1 +1,21 @@
-{}
+{
+	"Arc combo": "Combo",
+	"Arc main": "Main",
+	"Arc items": "Items",
+	"Arc more settings": "More settings",
+	"Arc clone": "Clone",
+	"Arc clone behaviour": "Behaviour",
+	"Arc clone loadout": "Clone combo",
+	"Arc push and teleport": "Push and teleport",
+	"Arc pushing": "Auto push",
+	"Arc teleporting": "Teleport",
+	"Arc other": "Other",
+	"Arc script": "Script",
+	"Arc omni dodge": "Omnislash dodge",
+	"Arc combo dodge": "Combo dodge",
+	"Arc original was on": "Arc original was on",
+	"Arc built-in page": "Built-in Arc Warden page",
+	"Arc not found": "Not found",
+	"Arc replaced": "Replaced",
+	"Arc left as is": "Left as is"
+}

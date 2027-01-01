@@ -1,0 +1,15 @@
+**EN**
+
+> **Arc Warden Pro 1.0.8**
+
+In Smart mode, hold **Double combo key** and put the cursor on an enemy. The double combos that one, and its icon shows on the clone panel. Let go and it goes back to farming and pushing.
+
+**Combo the target** no longer blocks autopush.
+
+**RU**
+
+> **Arc Warden Pro 1.0.8**
+
+В умном режиме зажми **Double combo key** и наведи курсор на врага. Двойник комбоит его, а на панели виден его портрет. Отпусти клавишу, и он снова фармит и пушит.
+
+**Combo the target** больше не блокирует автопуш.
