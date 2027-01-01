@@ -54,6 +54,7 @@
 	"Arc Warden Pro 1.0.6": "Arc Warden Pro 1.0.6",
 	"Arc Warden Pro 1.0.7": "Arc Warden Pro 1.0.7",
 	"Arc Warden Pro 1.0.8": "Arc Warden Pro 1.0.8",
+	"Git update test": "Проверка обновления с Git",
 	"Double combo key in Smart mode sends the double at the enemy under your cursor": "Клавиша комбо двойника в умном режиме шлёт его во врага под курсором",
 	"The clone panel shows that enemy's icon while the key is held": "Пока клавиша зажата, на панели двойника виден портрет этой цели",
 	"Combo the target no longer blocks autopush": "Комбо по цели больше не блокирует автопуш",

@@ -27,6 +27,7 @@ Page.DisabledNotice = {
 export const State = Page.AddToggle("State", true)
 Page.HeaderControl = State
 Page.Gate = State
+Page.AddShortDescription("Git update test")
 
 // The tabs and cards are made here so that their order does not depend on the import order. A card
 // sorts its rows by their priority; a popover keeps them as they are added.
